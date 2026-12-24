@@ -1,5 +1,5 @@
 {
- "key": "efb4814b",
+ "key": "ddc32e6a",
  "stars": 8,
  "contributions": 256,
  "repos": 20,
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
     "today": true
    },
-   null,
    null,
    null
   ]
