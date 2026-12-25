@@ -1,5 +1,5 @@
 {
- "key": "ddc32e6a",
+ "key": "cbd1db89",
  "stars": 8,
  "contributions": 256,
  "repos": 20,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
